@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <caption>Precio naranjas</caption>
+        <thead>
+                <tr>
+                    <td>Provincia</td>
+                    <td>Precio</td>
+                </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Malaga</td>
+                <td>0,54</td>
+            </tr>
+            <tr>
+                <td>Granada</td>
+                <td>0,45</td>
+            </tr>
+        </tbody>
+
+
+
+    </table>
+</body>
+</html>
